@@ -1,4 +1,4 @@
-# External Links
+Some external Links that might help:
 
 [CosmosEx Home](http://joo.kie.sk/?page_id=384)
 
