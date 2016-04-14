@@ -42,7 +42,7 @@ Optional:
 5.  Get access to the CE from your Atari
 6.  Bliss
 
-_Optional: Prepare WIFI_
+## Optional: Prepare WIFI
 
 Insert your Raspberry Pi compatible WIFI Dongle into CEs USB port.
 
