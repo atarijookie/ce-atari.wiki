@@ -5,8 +5,8 @@ standard ACSI commands are 6 bytes long :
 * 01 : LUN << 5 + block (hi 5bits)
 * 02 : block (mid 8bits)
 * 03 : block (low 8bits)
-* 04 : len
-* 05 : 0x00
+* 04 : block count
+* 05 : Control Byte
 
 The device is identified by a 3 bit ID and a 3 bit LUN (logical unit number).
 Command is a 5bit number.
@@ -23,8 +23,12 @@ Theses extended commands are 13 bytes long.
 command code :
 * 00 = TEST UNIT READY
 * 03 = REQUEST SENSE
+* 04 = FORMAT DRIVE
+* 05 = VERIFY TRACK
+* 06 = FORMAT TRACK
 * 08 = READ
 * 0A = WRITE
+* 0B = SEEK
 * 12 = INQUIRY
 * 15 = MODE SELECT
 * 1A = MODE SENSE
