@@ -22,16 +22,35 @@ Theses extended commands are 13 bytes long.
 ## ACSI Commands
 command code :
 * 00 = TEST UNIT READY
+* 01 = unused
+* 02 = unused
 * 03 = REQUEST SENSE
 * 04 = FORMAT DRIVE
 * 05 = VERIFY TRACK
 * 06 = FORMAT TRACK
+* 07 = unused
 * 08 = READ
+* 09 = unused
 * 0A = WRITE
 * 0B = SEEK
+* 0C = unused
+* 0D = unused
+* 0E = unused
+* 0F = unused
+* 10 = unused
+* 11 = unused
 * 12 = INQUIRY
+* 13 = unused
+* 14 = unused
 * 15 = MODE SELECT
+* 16 = unused
+* 17 = unused
+* 18 = unused
+* 19 = unused
 * 1A = MODE SENSE
+* 1B = unused
+* 1C = unused
+* 1D = unused
 * 1E = PREVENT ALLOW MEDIA REMOVAL
 * 1F = ICD COMMAND MARKER
 
