@@ -20,7 +20,7 @@ Theses extended commands are 13 bytes long.
 * 01 : 
 
 ## ACSI Commands
-command code :
+command codes :
 * 00 = TEST UNIT READY
 * 01 = unused
 * 02 = unused
@@ -56,13 +56,14 @@ command code :
 
 ## CosmosEx custom commands
 CosmosEx custom commands are in either 6 byte standard form, or 13 bytes ICD form.
+They are fake "Test unit Ready" (TUN) commands.
 
 ### short CE command
 * 00 : ID << 5
 * 01 : 'C'
 * 02 : 'E'
 * 03 : CosmosEx module id
-* 04 : xx
+* 04 : CosmosEx command id
 * 05 : xx
 
 ### long CE command
@@ -71,7 +72,7 @@ CosmosEx custom commands are in either 6 byte standard form, or 13 bytes ICD for
 * 02 : 'C'
 * 03 : 'E'
 * 04 : CosmosEx module id
-* 05 :
+* 05 : CosmosEx command id
 * 06 :
 * 07 :
 * 08 :
@@ -79,4 +80,12 @@ CosmosEx custom commands are in either 6 byte standard form, or 13 bytes ICD for
 * 0A :
 * 0B :
 * 0C :
+
+### CosmosEx modules :
+* #define HOSTMOD_CONFIG              1
+* #define HOSTMOD_LINUX_TERMINAL      2
+* #define HOSTMOD_TRANSLATED_DISK     3
+* #define HOSTMOD_NETWORK_ADAPTER     4
+* #define HOSTMOD_FDD_SETUP           5
+* #define HOSTMOD_MEDIA_STREAMING     6
 
