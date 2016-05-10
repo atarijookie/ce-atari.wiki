@@ -34,3 +34,30 @@ command code :
 * 1A = MODE SENSE
 * 1E = PREVENT ALLOW MEDIA REMOVAL
 * 1F = ICD COMMAND MARKER
+
+## CosmosEx custom commands
+CosmosEx custom commands are in either 6 byte standard form, or 13 bytes ICD form.
+
+### short CE command
+* 00 : ID << 5
+* 01 : 'C'
+* 02 : 'E'
+* 03 : CosmosEx module id
+* 04 : xx
+* 05 : xx
+
+### long CE command
+* 00 : ID << 5 + 0x1f (ICD marker)
+* 01 : 0x00
+* 02 : 'C'
+* 03 : 'E'
+* 04 : CosmosEx module id
+* 05 :
+* 06 :
+* 07 :
+* 08 :
+* 09 :
+* 0A :
+* 0B :
+* 0C :
+
