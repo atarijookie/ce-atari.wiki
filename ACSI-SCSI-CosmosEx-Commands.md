@@ -84,8 +84,8 @@ They are fake "Test unit Ready" (TUN) commands.
 ### CosmosEx modules :
 * #define HOSTMOD_CONFIG              1
 * #define HOSTMOD_LINUX_TERMINAL      2
-* #define HOSTMOD_TRANSLATED_DISK     3  : [netadapter_commands.h](https://github.com/atarijookie/ce-atari/blob/master/ce_main_app/network/netadapter_commands.h)
-* #define HOSTMOD_NETWORK_ADAPTER     4
+* #define HOSTMOD_TRANSLATED_DISK     3 : [translated/gemdos.h](https://github.com/atarijookie/ce-atari/blob/master/ce_main_app/translated/gemdos.h)
+* #define HOSTMOD_NETWORK_ADAPTER     4 : [netadapter_commands.h](https://github.com/atarijookie/ce-atari/blob/master/ce_main_app/network/netadapter_commands.h)
 * #define HOSTMOD_FDD_SETUP           5
 * #define HOSTMOD_MEDIA_STREAMING     6
 
