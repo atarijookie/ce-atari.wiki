@@ -3,6 +3,7 @@ It's actually quite easy.
 1. Make sure you have plenty of space in both `/` and `/root`: https://coderwall.com/p/mhj8jw/raspbian-how-to-resize-the-root-partition-to-fill-sd-card
 1. `apt-get update && apt-get upgrade` (wont hurt)
 1. `apt-get install raspberrypi-kernel-headers`
+1. `cd /lib/modules/$(uname -r)/build/arch && ln -s arm arm armv6l`
 
 After that you shouldn't have any troubles. Be sure to use `raspberrypi-kernel-headers` and not the generic `linux-headers` package!
 
