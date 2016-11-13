@@ -18,9 +18,9 @@ You should see something as
 
 Then we need to setup the mount point, i.e. some empty directory on your filesystem, usually under `/srv`:
 
-`sudo mkdir /srv/nfs/ce-atari.git` (used for development)
+`sudo mkdir -p /srv/nfs/ce-atari.git` (used for development)
 
-`sudo mkdir /srv/nfs/ce-share` (used for sharing files between Atari and PC)
+`sudo mkdir -p /srv/nfs/ce-share` (used for sharing files between Atari and PC)
 
 Now, let's open `/etc/exports` and set the appropriate user mapping:
 
@@ -30,7 +30,13 @@ Now, let's open `/etc/exports` and set the appropriate user mapping:
 
 `/srv/nfs/ce-share     *(rw,no_subtree_check,nohide,all_squash,anonuid=1000,anongid=1001)`
 
-See the 1000 and 1001 numbers? That's my UID and GID. That means that if the RPi will access those folders, it will convert RPi's UID/GID (which is usually root = 0) to mine.
+See the 1000 and 1001 numbers? That's my UID and GID. That means that if the RPi will access those folders, it will convert RPi's UID/GID (which is usually root = 0) to mine. Run `sudo exportfs -rav` to register your changes.
+
+If not done before, start and enable the NFS service:
+
+`sudo systemctl start nfs-server.service`
+
+`sudo systemctl enable nfs-server.service`
 
 Now only thing left is to setup `/etc/fstab`:
 
