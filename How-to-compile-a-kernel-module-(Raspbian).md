@@ -26,3 +26,7 @@ The `rpi-update` developers [don't](https://github.com/Hexxeh/rpi-update/issues/
 1. or use another script, `rpi-source`: https://github.com/notro/rpi-source/wiki
 
 `rpi-source` is fine except it downloads the whole freaking source tree, not just headers.
+
+### Removing (hopefully) useless backups
+
+See https://tech.enekochan.com/en/2014/03/07/delete-backups-after-rpi-update/ ... `rpi-update` backs up `/boot` and `/lib/modules`. You can safely delete those directories (with `.bak` suffix) plus `/lib/modules/<previous kernel version>` and `/lib/modules/<any version>-v7+` (if using RPi B+) if you don't see any strange behaviour, it will spare you a few megs.
