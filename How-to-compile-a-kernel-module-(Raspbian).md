@@ -14,3 +14,15 @@ For instance, this is how I made my TL-WN823Nv2 wifi dongle working (it uses 819
 1. reboot (or `modprobe 8192eu`)
 
 After this, I got `wlan0` and could configure it easily. (not quite, see [#79](https://github.com/atarijookie/ce-atari/issues/79), had to edit /etc/wpa_supplicant/wpa_supplicant.conf by hand)
+
+### Issue after rpi-update
+
+If you install `rpi-update` (an automatic script to update firmware/kernel etc -- again, this is mainly because of lack of support for normal debian packages for the kernel) you'll soon notice that it does update the kernel but kernel headers are kept intact. What is not exactly cool because then you can't use your (previously working) kernel modules, as mine above.
+
+The `rpi-update` developers [don't](https://github.com/Hexxeh/rpi-update/issues/55) give [a fuck](https://github.com/Hexxeh/rpi-update/issues/148) about that, you have two options:
+
+1. get the headers manually: https://www.raspberrypi.org/forums/viewtopic.php?p=179845
+
+1. or use another script, `rpi-source`: https://github.com/notro/rpi-source/wiki
+
+`rpi-source` is fine except it downloads the whole freaking source tree, not just headers.
