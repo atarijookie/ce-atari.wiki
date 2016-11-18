@@ -55,3 +55,7 @@ For development, you can mount the git folder like this:
 `mount -vv -t nfs -o nolock IP_ADDRESS_OF_YOUR_PC:/srv/nfs/ce-atari.git /mnt/ce`
 
 `/mnt/ce` must exist. Now, if you do `ls -l /mnt/ce`, you see the UID and GID doesn't really match (it's `pi` and `1001`) but don't worry. Try to do `touch /mnt/ce/hello_there` -- and do `ls -l hello_there` on your PC -- the flags and the UID/GID will be set correctly, to your PC user (and not `root` or `pi` or whatever else).
+
+## Mounting taking too long ##
+
+With the update to Linux 4.4 I'd experienced awfully long mounting times. This was caused by the fact that nfs mount has started using NFSv4 as default which isn't set up on my server. It's easily solvable, just add `-overs=3` to your `mount` command line.
