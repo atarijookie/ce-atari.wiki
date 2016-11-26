@@ -73,12 +73,12 @@ They are fake "Test unit Ready" (TUN) commands.
 * 03 : 'E'
 * 04 : CosmosEx module id
 * 05 : CosmosEx command id
-* 06 :
-* 07 :
-* 08 :
-* 09 :
-* 0A :
-* 0B :
+* 06 : arg1
+* 07 : arg2
+* 08 : arg3
+* 09 : arg4
+* 0A : arg5
+* 0B : arg6
 * 0C :
 
 ### CosmosEx modules :
