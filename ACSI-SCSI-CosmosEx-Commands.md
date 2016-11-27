@@ -31,7 +31,7 @@ command codes :
 * 07 = unused
 * 08 = READ
 * 09 = unused
-* 0A = WRITE
+* 0A = WRITE (PRINT for SLM Printers)
 * 0B = SEEK
 * 0C = unused
 * 0D = unused
@@ -48,7 +48,7 @@ command codes :
 * 18 = unused
 * 19 = unused
 * 1A = MODE SENSE
-* 1B = unused
+* 1B = STOP PRINT
 * 1C = unused
 * 1D = unused
 * 1E = PREVENT ALLOW MEDIA REMOVAL
