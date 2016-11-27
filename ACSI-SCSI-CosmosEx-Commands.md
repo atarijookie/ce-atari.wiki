@@ -43,14 +43,14 @@ command codes :
 * 13 = unused
 * 14 = unused
 * 15 = MODE SELECT
-* 16 = unused
-* 17 = unused
+* 16 = RESERVE (only SCSI?)
+* 17 = RELEASE (only SCSI?)
 * 18 = unused
 * 19 = unused
 * 1A = MODE SENSE
-* 1B = STOP PRINT
+* 1B = START STOP UNIT / STOP PRINT
 * 1C = unused
-* 1D = unused
+* 1D = SEND DIAGNOSTIC (only SCSI?)
 * 1E = PREVENT ALLOW MEDIA REMOVAL
 * 1F = ICD COMMAND MARKER
 
