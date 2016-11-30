@@ -17,7 +17,17 @@ As sectors are 512 bytes, this makes the 1GB limit.
 To overcome this limitation, the company ICD introduced devices which understand "extended commands".
 Theses extended commands are 13 bytes long.
 * 00 : ID << 5 + 0x1f (ICD command marker)
-* 01 : 
+* 01 : (long) command code
+* 02 : LUN << 5 + xxx
+* 03 : 
+* 04 : 
+* 05 : 
+* 06 : 
+* 08 : 
+* 09 : 
+* 0A : 
+* 0B : 
+* 0C : 
 
 ## ACSI Commands
 command codes :
@@ -53,6 +63,17 @@ command codes :
 * 1D = SEND DIAGNOSTIC (only SCSI?)
 * 1E = PREVENT ALLOW MEDIA REMOVAL
 * 1F = ICD COMMAND MARKER
+
+long command codes : 
+* 25 = READ CAPACITY
+* 28 = READ10
+* 2A = WRITE10
+* 2F = VERIFY
+* 3E = READ_LONG
+* 3F = WRITE_LONG
+* A0 = REPORT LUNS
+
+see more [SCSI Commands on Wikipedia](https://en.wikipedia.org/wiki/SCSI_command)
 
 ## CosmosEx custom commands
 CosmosEx custom commands are in either 6 byte standard form, or 13 bytes ICD form.
