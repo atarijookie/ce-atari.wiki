@@ -5,7 +5,7 @@ standard ACSI commands are 6 bytes long :
 * 01 : LUN << 5 + block (hi 5bits)
 * 02 : block (mid 8bits)
 * 03 : block (low 8bits)
-* 04 : block count
+* 04 : count
 * 05 : Control Byte
 
 The device is identified by a 3 bit ID and a 3 bit LUN (logical unit number).
@@ -19,12 +19,12 @@ Theses extended commands are 13 bytes long.
 * 00 : ID << 5 + 0x1f (ICD command marker)
 * 01 : (long) command code
 * 02 : LUN << 5 + xxx
-* 03 : 
-* 04 : 
-* 05 : 
-* 06 : 
-* 08 : 
-* 09 : 
+* 03 : block
+* 04 : block
+* 05 : block
+* 06 : block
+* 08 : count
+* 09 : count
 * 0A : 
 * 0B : 
 * 0C : 
