@@ -76,7 +76,7 @@ The config file based on various sources I found on the net, like this one: http
 
 `make install`
 
-cd `..`
+`cd ..`
 
 # openssl
 
