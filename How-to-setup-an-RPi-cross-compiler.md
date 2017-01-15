@@ -82,7 +82,7 @@ The config file based on various sources I found on the net, like this one: http
 
 `tar xzf curl-7.38.0.tar.gz`
 
-`./configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf --host=arm-rpi-linux-gnueabihf`
+`./configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf --host=arm-rpi-linux-gnueabihf --with-ssl=$HOME/gnu-tools/arm-rpi-linux-gnueabihf`
 
 `make`
 
