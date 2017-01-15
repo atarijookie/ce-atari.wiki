@@ -52,7 +52,7 @@ The config file based on various sources I found on the net, like this one: http
 
 `cd bcm2835-1.50`
 
-`./configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf --host=arm-rpi-linux-gnueabihf`
+`./configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf/arm-rpi-linux-gnueabihf --host=arm-rpi-linux-gnueabihf`
 
 `make`
 
@@ -70,7 +70,7 @@ The config file based on various sources I found on the net, like this one: http
 
 `cd zlib-1.2.10`
 
-`CC=arm-rpi-linux-gnueabihf-gcc AR=arm-rpi-linux-gnueabihf-ar ./configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf`
+`CC=arm-rpi-linux-gnueabihf-gcc AR=arm-rpi-linux-gnueabihf-ar ./configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf/arm-rpi-linux-gnueabihf`
 
 `make`
 
@@ -86,7 +86,7 @@ cd `..`
 
 `cd openssl-1.0.1t`
 
-`./Configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf os/compiler:arm-rpi-linux-gnueabihf-gcc`
+`./Configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf/arm-rpi-linux-gnueabihf os/compiler:arm-rpi-linux-gnueabihf-gcc`
 
 `make`
 
@@ -100,7 +100,7 @@ cd `..`
 
 `tar xzf curl-7.38.0.tar.gz`
 
-`./configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf --host=arm-rpi-linux-gnueabihf --with-ssl=$HOME/gnu-tools/arm-rpi-linux-gnueabihf --with-zlib=$HOME/gnu-tools/arm-rpi-linux-gnueabihf`
+`./configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf/arm-rpi-linux-gnueabihf --host=arm-rpi-linux-gnueabihf`
 
 `make`
 
@@ -112,4 +112,4 @@ cd `..`
 
 `cd <ce-atari.git>/ce_main_app`
 
-`make CC=arm-rpi-linux-gnueabihf-gcc CXX=arm-rpi-linux-gnueabihf-g++`
+`make CC=arm-rpi-linux-gnueabihf-gcc CXX=arm-rpi-linux-gnueabihf-g++ DISTRO=raspbian`
