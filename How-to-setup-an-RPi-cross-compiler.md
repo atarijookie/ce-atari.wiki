@@ -60,6 +60,34 @@ The config file based on various sources I found on the net, like this one: http
 
 `cd ..`
 
+# openssl
+
+`wget https://www.openssl.org/source/old/1.0.1/openssl-1.0.1t.tar.gz`
+
+`tar xzf openssl-1.0.1t.tar.gz`
+
+`cd openssl-1.0.1t`
+
+`./Configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf os/compiler:arm-rpi-linux-gnueabihf-gcc`
+
+`make`
+
+`make install`
+
+`cd ..`
+
+# curl
+
+`wget https://curl.haxx.se/download/curl-7.38.0.tar.gz`
+
+`tar xzf curl-7.38.0.tar.gz`
+
+`./configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf --host=arm-rpi-linux-gnueabihf`
+
+`make`
+
+`make install`
+
 # ce_main_app
 
 `cd <ce-atari.git>/ce_main_app`
