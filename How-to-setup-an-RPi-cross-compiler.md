@@ -40,6 +40,10 @@ The config file based on various sources I found on the net, like this one: http
 
 (I recommend to put this into your `.bash_profile`)
 
+`chmod -R +w $HOME/gnu-tools/arm-rpi-linux-gnueabihf`
+
+(for some reason access is set to read only)
+
 # bcm2835
 
 `wget http://www.airspayce.com/mikem/bcm2835/bcm2835-1.50.tar.gz`
@@ -48,6 +52,16 @@ The config file based on various sources I found on the net, like this one: http
 
 `cd bcm2835-1.50`
 
-xxx
+`./configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf --host=arm-rpi-linux-gnueabihf`
+
+`make`
+
+`make install`
 
 `cd ..`
+
+# ce_main_app
+
+`cd <ce-atari.git>/ce_main_app`
+
+`make CC=arm-rpi-linux-gnueabihf-gcc CXX=arm-rpi-linux-gnueabihf-g++`
