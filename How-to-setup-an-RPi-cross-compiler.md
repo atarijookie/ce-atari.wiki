@@ -60,6 +60,24 @@ The config file based on various sources I found on the net, like this one: http
 
 `cd ..`
 
+# zlib
+
+`wget http://www.zlib.net/zlib-1.2.10.tar.gz`
+
+(1.2.8 is not directly available but I don't think that's a problem)
+
+`tar xzf zlib-1.2.10.tar.gz`
+
+`cd zlib-1.2.10`
+
+`CC=arm-rpi-linux-gnueabihf-gcc AR=arm-rpi-linux-gnueabihf-ar ./configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf`
+
+`make`
+
+`make install`
+
+cd `..`
+
 # openssl
 
 `wget https://www.openssl.org/source/old/1.0.1/openssl-1.0.1t.tar.gz`
@@ -82,11 +100,13 @@ The config file based on various sources I found on the net, like this one: http
 
 `tar xzf curl-7.38.0.tar.gz`
 
-`./configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf --host=arm-rpi-linux-gnueabihf --with-ssl=$HOME/gnu-tools/arm-rpi-linux-gnueabihf`
+`./configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf --host=arm-rpi-linux-gnueabihf --with-ssl=$HOME/gnu-tools/arm-rpi-linux-gnueabihf --with-zlib=$HOME/gnu-tools/arm-rpi-linux-gnueabihf`
 
 `make`
 
 `make install`
+
+`cd ..`
 
 # ce_main_app
 
