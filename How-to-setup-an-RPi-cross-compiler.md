@@ -30,6 +30,8 @@ I'm going to use `$HOME/gnu-tools` as my target directory and a build directory 
 
 The config file based on various sources I found on the net, like this one: https://gist.github.com/h0tw1r3/19e48ae3021122c2a2ebe691d920a9ca and this one: https://github.com/raspberrypi/tools/blob/master/configs/arm-rpi-4.9.3-linux-gnueabihf.config. I've tweaked some versions to match the ones found in Raspbian (or be reasonably close).
 
+`ct-ng upgradeconfig`
+
 `ct-ng build`
 
 (this will take a while...)
