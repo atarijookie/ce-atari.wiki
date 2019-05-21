@@ -115,3 +115,29 @@ The config file based on various sources I found on the net, like this one: http
 `cd <ce-atari.git>/ce_main_app`
 
 `make CC=arm-rpi-linux-gnueabihf-gcc CXX=arm-rpi-linux-gnueabihf-g++ DISTRO=raspbian`
+
+# Another approach: Raspberry official tools
+
+This will stuck us with the official gcc-4.9 (which is rather outdated nowadays) and requires us having the RPi machine on the network but it is free of any compilation hassle.
+
+`mkdir -p $HOME/Projects && cd $HOME/Projects && git clone https://github.com/raspberrypi/tools rpi-tools.git`
+
+`ln -s $HOME/Projects/rpi-tools.git/arm-bcm2708/arm-linux-gnueabihf $HOME/gnu-tools/arm-linux-gnueabihf`
+
+`export PATH=$HOME/gnu-tools/arm-linux-gnueabihf/bin:$PATH`
+
+(I recommend to put this into your `.bash_profile`)
+
+In the RPi shell:
+
+1. `apt-get update && apt-get upgrade` (wont hurt)
+1. `apt-get install libz-dev libcurl4-openssl-dev libssl-dev`
+
+Back on the PC:
+
+1. `scp -r root@RPI_MACHINE_IP:/usr/{include,lib,local/include,local/lib} $HOME/gnu-tools/arm-linux-gnueabihf/arm-linux-gnueabihf/sysroot/usr`
+1. `cd $HOME/gnu-tools/arm-linux-gnueabihf/arm-linux-gnueabihf/sysroot/usr/include && ln -s arm-linux-gnueabihf/curl curl`
+
+Compile `ce_main_app` as:
+
+`make CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ DISTRO=raspbian_stretch`
