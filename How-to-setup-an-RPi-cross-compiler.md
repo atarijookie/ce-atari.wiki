@@ -10,7 +10,7 @@ RPi's compilers are usually configured with `--with-arch=armv6 --with-tune=arm11
 
 Namely, if you see that your distribution offers a gcc for ARM and it's configured for armv7 by default, you shouldn't use its support libraries (glibc etc). On the other hand, this is important only if you use static linking (not our case) or shipping your product with other than system libraries (not our case either).
 
-In Debian/Ubuntu/Travis the package to install is `g++-arm-linux-gnueabihf` (don't overlook the `hf`, there is a non-hf version available, too). It defaults to `--with-arch=armv7-a --with-fpu=vfpv3-d16 --with-float=hard --with-mode=thumb` so clearly, you have to override it in `CFLAGS`/`CXXFLAGS` as mentioned.
+In Debian/Ubuntu/Travis the package to install is `g++-arm-linux-gnueabihf` (don't overlook the `hf`, there is a non-hf version available, too). It defaults to `--with-arch=armv7-a --with-fpu=vfpv3-d16 --with-float=hard --with-mode=thumb` so clearly, you have to override it in `CFLAGS`/`CXXFLAGS` as mentioned. If compiling a library, `arm-linux-gnueabihf-gcc` uses `/usr/arm-linux-gnueabihf` prefix.
 
 I'm going to use `$HOME/gnu-tools` as my target directory and a build directory somewhere on my disk. I'm assuming we're in this build directory all the time.
 
