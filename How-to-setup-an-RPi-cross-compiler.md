@@ -6,7 +6,7 @@ So can we take just the first `arm-linux-gnueabihf` toolchain we find and starti
 
 The biggest danger is in different _defaults_, in other words, for what platform your code is generated for by default. Usually, arm targets are configured to generate code for ARMv7 architecture while the first RPi is running on an ARMv6. Running such executable on RPi 1 could lead to an application crash.
 
-RPi's compilers are usually configured with `--with-arch=armv6 --with-tune=arm1176jz-s --with-fpu=vfp --with-float=hard` (you can get this information by running `arm-linux-gnueabihf-gcc -v`), i.e. they bow to the lowest common denominator, the RPi 1. If this is not the case of your compiler, nothing is lost: you can enforce these flags in `CFLAGS` and `CXXFLAGS` respectively: `-march=armv6 -mtune=arm1176jzf-s -mfpu=vfp -mfloat-abi=hard`. It's important you set this flags for every project you are cross-compiling.
+RPi's compilers are usually configured with `--with-arch=armv6 --with-tune=arm1176jz-s --with-fpu=vfp --with-float=hard` (you can get this information by running `arm-linux-gnueabihf-gcc -v`), i.e. they bow to the lowest common denominator, the RPi 1. If this is not the case of your compiler, nothing is lost: you can enforce these flags in `CFLAGS` and `CXXFLAGS` respectively: `-march=armv6 -mtune=arm1176jzf-s -mfpu=vfp -mfloat-abi=hard -marm`. It's important you set this flags for every project you are cross-compiling.
 
 Namely, if you see that your distribution offers a gcc for ARM and it's configured for armv7 by default, you shouldn't use its support libraries (glibc etc). On the other hand, this is important only if you use static linking (not our case) or shipping your product with other than system libraries (not our case either).
 
