@@ -114,6 +114,8 @@ The config file based on various sources I found on the net, like this one: http
 
 `tar xzf curl-7.38.0.tar.gz`
 
+`cd curl-7.38.0`
+
 `./configure --prefix=$HOME/gnu-tools/arm-rpi-linux-gnueabihf/arm-rpi-linux-gnueabihf --host=arm-rpi-linux-gnueabihf`
 
 `make`
